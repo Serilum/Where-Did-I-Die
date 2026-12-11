@@ -1,7 +1,7 @@
 package com.serilum.wheredididie.util;
 
-import com.natamus.collective.functions.StringFunctions;
-import com.natamus.collective.functions.TaskFunctions;
+import com.serilum.collective.functions.StringFunctions;
+import com.serilum.collective.functions.TaskFunctions;
 import com.serilum.wheredididie.config.ConfigHandler;
 import net.minecraft.ChatFormatting;
 import net.minecraft.client.Minecraft;

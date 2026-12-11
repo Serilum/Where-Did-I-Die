@@ -1,6 +1,6 @@
 package com.serilum.wheredididie;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.wheredididie.util.Reference;
 import net.fabricmc.api.ClientModInitializer;
 
